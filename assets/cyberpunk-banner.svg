@@ -1,0 +1,69 @@
+<svg width="900" height="220" viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090a0f" />
+      <stop offset="50%" stop-color="#140b29" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" />
+      <stop offset="50%" stop-color="#ff007f" />
+      <stop offset="100%" stop-color="#7000ff" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#00f0ff" stroke-opacity="0.07" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="220" rx="12" fill="url(#bgGrad)" />
+  <rect width="900" height="220" rx="12" fill="url(#grid)" />
+
+  <!-- Cyberpunk Border -->
+  <rect x="2" y="2" width="896" height="216" rx="10" fill="none" stroke="url(#neonLine)" stroke-width="2" />
+
+  <!-- Corner Accents -->
+  <path d="M 20 2 L 60 2 M 2 20 L 2 60" stroke="#00f0ff" stroke-width="3" fill="none" filter="url(#glow)" />
+  <path d="M 880 218 L 840 218 M 898 200 L 898 160" stroke="#ff007f" stroke-width="3" fill="none" filter="url(#glow)" />
+
+  <!-- Animated Scanline -->
+  <line x1="0" y1="0" x2="900" y2="0" stroke="#00f0ff" stroke-opacity="0.25" stroke-width="2">
+    <animate attributeName="y1" from="0" to="220" dur="4s" repeatCount="indefinite" />
+    <animate attributeName="y2" from="0" to="220" dur="4s" repeatCount="indefinite" />
+  </line>
+
+  <!-- System Status Tag -->
+  <text x="45" y="45" font-family="'Fira Code', 'Courier New', monospace" font-size="13" fill="#00f0ff" letter-spacing="2">
+    [SYS.ONLINE // NEURAL_LINK_ACTIVE]
+  </text>
+
+  <!-- Main Title -->
+  <text x="45" y="110" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="900" fill="#ffffff" letter-spacing="3" filter="url(#glow)">
+    MAHIR MAKAR
+  </text>
+
+  <!-- Subtitle -->
+  <text x="45" y="148" font-family="'Fira Code', 'Courier New', monospace" font-size="18" fill="#ff007f" font-weight="bold" letter-spacing="1.5">
+    &gt; AI / ML ENGINEER  |  MULTI-AGENT SYSTEMS  |  RL &amp; LLMs
+  </text>
+
+  <!-- Decorative Terminal Bars -->
+  <rect x="45" y="175" width="180" height="4" rx="2" fill="#00f0ff" filter="url(#glow)" />
+  <rect x="235" y="175" width="60" height="4" rx="2" fill="#ff007f" />
+  <rect x="305" y="175" width="20" height="4" rx="2" fill="#7000ff" />
+
+  <!-- Right Side HUD Circle -->
+  <circle cx="800" cy="110" r="55" fill="none" stroke="#00f0ff" stroke-width="1.5" stroke-dasharray="10 6" stroke-opacity="0.6">
+    <animateTransform attributeName="transform" type="rotate" from="0 800 110" to="360 800 110" dur="18s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="800" cy="110" r="40" fill="none" stroke="#ff007f" stroke-width="1.5" stroke-dasharray="6 8" stroke-opacity="0.8">
+    <animateTransform attributeName="transform" type="rotate" from="360 800 110" to="0 800 110" dur="12s" repeatCount="indefinite" />
+  </circle>
+  <text x="800" y="115" text-anchor="middle" font-family="'Fira Code', monospace" font-size="14" fill="#00f0ff" font-weight="bold">
+    AI.EXE
+  </text>
+</svg>
