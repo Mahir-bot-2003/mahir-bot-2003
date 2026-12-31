@@ -1,142 +1,109 @@
+<!-- Creative Animated Header -->
 <div align="center">
-
-<!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:87AE73,50:302b63,100:24243e&height=200&section=header&text=Mahir%20Makar&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%E2%80%A2%20Student&descAlignY=60&descSize=18&descColor=a78bfa"/>
-
-<!-- Typing Animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&random=false&width=600&lines=Computer+Science+%26+Engineering+Student;Aspiring+AI+%2F+ML+Engineer;Building+the+Future%2C+One+Commit+at+a+Time)](https://git.io/typing-svg)
-
-<br/>
-
-<!-- Social / Contact Badges -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahir-makar/)
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahirmakar25@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MAHIR-BOT-2003)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=MAHIR-BOT-2003&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS)
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:a855f7,100:ec4899&height=220&section=header&text=Mahir%20Makar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Student%20%7C%20AI%20%26%20ML%20Engineer%20%7C%20Building%20Intelligent%20Systems&descAlignY=60&descSize=18" width="100%" />
 </div>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Building+Multi-Agent+AI+Systems;Training+LLMs+%26+RL+Agents+from+Scratch;Open+to+AI%2FML+Internships+%26+Roles!" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Mahir-bot-2003&label=Profile%20Views&color=8b5cf6&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/Mahir-bot-2003?tab=followers">
+    <img src="https://img.shields.io/github/followers/Mahir-bot-2003?label=Followers&style=for-the-badge&color=ec4899" alt="Followers" />
+  </a>
+</p>
 
 ---
 
 ## 🧠 About Me
 
-```python
-class MahirMakar:
-    def __init__(self):
-        self.name        = "Mahir Makar"
-        self.role        = "CS & Engineering Student"
-        self.focus       = ["Artificial Intelligence", "Machine Learning", "Mobile Development"]
-        self.stack       = ["Python", "Flutter", "Dart", "C++"]
-        self.learning    = ["Deep Learning", "Neural Networks", "Cross-Platform Dev"]
-        self.goal        = "Building intelligent systems that make a real difference"
+Hi! I'm **Mahir Makar** (`Mahir-bot-2003`), a student passionate about **Artificial Intelligence, Machine Learning, and Deep Learning**. I love building hands-on AI systems from the ground up—from training minimal GPT-style language models and PPO reinforcement learning agents to orchestrating multi-agent LLM platforms and real-time computer vision apps.
 
-    def get_quote(self):
-        return "Learning by building — one project at a time! 🚀"
-
-me = MahirMakar()
-print(me.get_quote())
-```
+- 🔭 **Currently working on:** Multi-agent AI workflows, LLM architectures, and Reinforcement Learning
+- 🎯 **Goal:** Actively seeking **AI / ML Engineer** & **Research Intern** opportunities
+- 💡 **Interests:** Generative AI, Transformers, Reinforcement Learning, Computer Vision, MLOps
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 Featured AI & ML Projects
+
+| Project | Description | Tech |
+| :--- | :--- | :--- |
+| [**AI_debate_arena**](https://github.com/Mahir-bot-2003/AI_debate_arena) | Stateful, multi-agent AI debate platform where five specialized AI agents debate across structured rounds, verify claims, and produce a final verdict. | `Python` `Multi-Agent AI` |
+| [**SMALL_GPT**](https://github.com/Mahir-bot-2003/SMALL_GPT) | Minimal GPT-style language model trained from scratch on the TinyStories dataset. | `Python` `PyTorch` `Transformers` |
+| [**Lunar_lander**](https://github.com/Mahir-bot-2003/Lunar_lander) | Neural network trained to land a rocket using PPO reinforcement learning, custom reward shaping, and reward hacking demos. | `Python` `RL` `PPO` |
+| [**Cat_gesture_meme**](https://github.com/Mahir-bot-2003/Cat_gesture_meme) | Interactive computer vision desktop app built with Google MediaPipe, OpenCV, and CustomTkinter. | `Python` `OpenCV` `MediaPipe` |
+| [**Study-Compass**](https://github.com/Mahir-bot-2003/Study-Compass) | Offline-first daily study tracker for GATE, DSA, projects, and AI/ML learning. | `JavaScript` `HTML/CSS` |
+
+---
+
+## 🛠️ Tech Stack & Skills
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-### Frameworks & Tools
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
-### Design & Dev Tools
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Clip Studio Paint](https://img.shields.io/badge/Clip%20Studio%20Paint-CFD3D3?style=for-the-badge&logo=ClipStudioPaint&logoColor=black)
-
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mahir-bot-2003&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahir-bot-2003&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
 </div>
 
----
-
-## 🚀 Current Focus
-
 <div align="center">
-
-| 🤖 AI / ML Engineering | 📱 Mobile Development |
-|:---|:---|
-| ▸ Building end-to-end ML pipelines | ▸ Crafting cross-platform apps with Flutter & Dart |
-| ▸ Exploring deep learning architectures | ▸ Designing clean, intuitive mobile UIs |
-| ▸ Working on real-world AI projects | ▸ Integrating AI models into mobile apps |
-
-| 🧩 Core CS Projects | 🌱 Always Learning |
-|:---|:---|
-| ▸ Strengthening algorithms & data structures | ▸ Keeping up with the latest AI research |
-| ▸ Practicing system design principles | ▸ Contributing to open-source projects |
-| ▸ Solving competitive programming challenges | ▸ Expanding into backend & cloud integrations |
-
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mahir-bot-2003&theme=tokyonight&hide_border=true" />
 </div>
 
 ---
 
-## 📊 GitHub Statistics
+## 🐍 Contribution Snake
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MAHIR-BOT-2003/MAHIR-BOT-2003/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MAHIR-BOT-2003/MAHIR-BOT-2003/output/github-snake.svg">
-  <img alt="github snake" src="https://raw.githubusercontent.com/MAHIR-BOT-2003/MAHIR-BOT-2003/output/github-snake.svg">
-</picture>
-
-</div>
-
-</div>
-<div align="center">
-<br/><br/>
-
-![MAHIR-BOT-2003's Language Stats](https://git-hub-stats-card-generator.vercel.app/api/svg?username=MAHIR-BOT-2003&type=languages&theme=tokyonight&chart=donut)
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mahir-bot-2003/Mahir-bot-2003/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mahir-bot-2003/Mahir-bot-2003/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Mahir-bot-2003/Mahir-bot-2003/output/github-contribution-grid-snake.svg" />
+  </picture>
 </div>
 
 ---
 
+## ⏱️ WakaTime Coding Stats
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-[![Mahir's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=MAHIR-BOT-2003&bg_color=0d1117&color=a78bfa&line=7c3aed&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
 
 ---
 
-## 📫 Get In Touch
+## 📝 Latest Blog Posts
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+---
+
+## 🎧 Spotify Now Playing
 
 <div align="center">
-
-I'm always open to collaborating on **AI/ML projects**, **Flutter apps**, or anything creative and technically challenging.
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahir-makar/)
-[![Email Me](https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahirmakar25@gmail.com)
-
+  <!-- Replace with your Spotify Now Playing Vercel URL after deploying -->
+  <a href="https://open.spotify.com/">
+    <img src="https://novatorem-sage.vercel.app/api/spotify?background_color=0d1117&border_color=a855f7" alt="Spotify Now Playing" />
+  </a>
 </div>
 
 ---
 
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=footer"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:a855f7,100:ec4899&height=120&section=footer" width="100%" />
 </div>
