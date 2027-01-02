@@ -28,22 +28,71 @@ I enjoy moving between the fundamentals—algorithms, model training, data analy
 - ⚙️ **Building products:** taking ideas from prototype to usable experiences
 - 🌱 **Current mindset:** learn deeply, ship consistently, and improve through feedback
 
-## Selected Work
+## Project Portfolio
 
-A few projects that represent the areas I'm exploring:
+A focused collection of projects across AI, machine learning, and intelligent applications.
 
-| Project | Focus | What to explore |
-|:--|:--|:--|
-| [**FinFlow**](https://github.com/Mahir-bot-2003/FinFlow) | FinTech / Software | A finance-focused application project |
-| [**SARA-AI**](https://github.com/Mahir-bot-2003/SARA-AI) | AI / Software | An AI-oriented application |
-| [**Medicqo**](https://github.com/Mahir-bot-2003/Medicqo) | HealthTech / Software | A healthcare-focused application project |
-| [**EDA-Mule-Detection**](https://github.com/Mahir-bot-2003/EDA-Mule-Detection) | Data Science | Exploratory analysis for mule/fraud detection |
-| [**SMALL_GPT**](https://github.com/Mahir-bot-2003/SMALL_GPT) | Deep Learning | A small GPT-style language-model experiment |
-| [**AI_debate_arena**](https://github.com/Mahir-bot-2003/AI_debate_arena) | Multi-Agent AI | A structured AI debate project |
-| [**Lunar_lander**](https://github.com/Mahir-bot-2003/Lunar_lander) | Reinforcement Learning | A reinforcement-learning experiment |
-| [**PromptShell**](https://github.com/Mahir-bot-2003/PromptShell) | Developer Tools | A project exploring prompt-focused tooling |
+<div align="center">
 
-> Browse my [repositories](https://github.com/Mahir-bot-2003?tab=repositories) for more experiments and source code.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 [AI Debate Arena](https://github.com/Mahir-bot-2003/AI_debate_arena)
+Multi-agent AI debate project.
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 [SARA-AI](https://github.com/Mahir-bot-2003/SARA-AI)
+AI-powered application project.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔬 [Small GPT](https://github.com/Mahir-bot-2003/SMALL_GPT)
+A small GPT-style language-model experiment.
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 [Lunar Lander](https://github.com/Mahir-bot-2003/Lunar_lander)
+Reinforcement-learning experiment.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏥 [Medicqo](https://github.com/Mahir-bot-2003/Medicqo)
+Healthcare-focused application project.
+
+</td>
+<td width="50%" valign="top">
+
+### ✨ [Afterglow](https://github.com/Mahir-bot-2003/Afterglow)
+Explore the project and its implementation.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ [Mule Detection Model](https://github.com/Mahir-bot-2003/Mule-Detection-model)
+Machine-learning project focused on mule detection.
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
+</table>
+
+</div>
+
+> Explore the source code and project details in each repository.
 
 ## Technology & Tools
 
