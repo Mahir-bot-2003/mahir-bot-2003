@@ -1,119 +1,95 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=0EA5E9&center=true&vCenter=true&width=680&lines=CS+Student+exploring+AI+%26+Machine+Learning;Building+Multi-Agent+Systems+%26+LLMs+from+Scratch;Reinforcement+Learning+%26+Computer+Vision;Open+to+AI%2FML+Internships+%26+Research+Roles" alt="CS Student exploring AI & Machine Learning" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Mahir+Makar;AI+%26+Machine+Learning+Developer;Building+useful+software+with+Python;Exploring+LLMs%2C+Agents+%26+Intelligent+Systems" alt="Typing introduction" />
 
-<br/>
+<p>
+  <a href="https://github.com/Mahir-bot-2003"><img src="https://img.shields.io/badge/GitHub-Mahir--bot--2003-161B22?style=for-the-badge&logo=github" alt="GitHub"/></a>
+  <a href="https://github.com/Mahir-bot-2003?tab=followers"><img src="https://img.shields.io/github/followers/Mahir-bot-2003?style=for-the-badge&logo=github&label=Followers" alt="Followers"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Mahir-bot-2003&style=for-the-badge&color=2F81F7&label=Profile+Views" alt="Profile views"/>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Mahir--bot--2003-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mahir-bot-2003)
-[![Followers](https://img.shields.io/github/followers/Mahir-bot-2003?style=for-the-badge&color=0EA5E9&label=FOLLOWERS)](https://github.com/Mahir-bot-2003?tab=followers)
-[![Profile Views](https://komarev.com/ghpvc/?username=Mahir-bot-2003&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS)](https://github.com/Mahir-bot-2003)
+**AI/ML Developer · Python Developer · Computer Science Student**
 
-<samp>🎓 Computer Science Student &nbsp;·&nbsp; 🤖 AI / ML &nbsp;·&nbsp; 🌍 Open to Internships &amp; Research</samp>
+*I build, experiment, and learn by turning ideas into working software.*
 
 </div>
 
 ---
 
-## 👋 whoami
+## About
 
-```jsonc
-// mahir.json
-{
-  "name": "Mahir Makar",
-  "role": "CS Student",
-  "focus": ["LLMs & Transformers", "Multi-Agent Systems", "Reinforcement Learning", "Computer Vision"],
-  "languages": ["Python", "HTML5"],
-  "currently": "Training small models from scratch & building agentic workflows",
-  "openTo": ["AI/ML Internships", "Research collaboration", "Open source"]
-}
-```
+I'm **Mahir Makar**, a computer science student interested in building practical software and understanding the systems behind it. My work spans AI/ML experiments, data-driven applications, Python tooling, and product-focused development.
 
-I'm a **Computer Science student** who likes building **AI and Machine Learning systems from scratch** to understand how they actually work—from minimal GPT-style language models and PPO reinforcement learning agents to multi-agent LLM platforms and real-time computer vision apps.
+I enjoy moving between the fundamentals—algorithms, model training, data analysis—and the engineering required to turn prototypes into usable applications.
 
----
+- 🤖 **AI & machine learning:** language models, intelligent agents, model experimentation
+- 📊 **Data & analytics:** exploratory data analysis, visualization, and predictive workflows
+- 🐍 **Software development:** Python applications, APIs, and developer tools
+- ⚙️ **Building products:** taking ideas from prototype to usable experiences
+- 🌱 **Current mindset:** learn deeply, ship consistently, and improve through feedback
 
-## 🧰 Tech Stack
+## Selected Work
 
-<table>
-<tr>
-<td valign="top" width="50%">
+A few projects that represent the areas I'm exploring:
 
-### 🧠 AI / ML & Deep Learning
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+| Project | Focus | What to explore |
+|:--|:--|:--|
+| [**FinFlow**](https://github.com/Mahir-bot-2003/FinFlow) | FinTech / Software | A finance-focused application project |
+| [**SARA-AI**](https://github.com/Mahir-bot-2003/SARA-AI) | AI / Software | An AI-oriented application |
+| [**Medicqo**](https://github.com/Mahir-bot-2003/Medicqo) | HealthTech / Software | A healthcare-focused application project |
+| [**EDA-Mule-Detection**](https://github.com/Mahir-bot-2003/EDA-Mule-Detection) | Data Science | Exploratory analysis for mule/fraud detection |
+| [**SMALL_GPT**](https://github.com/Mahir-bot-2003/SMALL_GPT) | Deep Learning | A small GPT-style language-model experiment |
+| [**AI_debate_arena**](https://github.com/Mahir-bot-2003/AI_debate_arena) | Multi-Agent AI | A structured AI debate project |
+| [**Lunar_lander**](https://github.com/Mahir-bot-2003/Lunar_lander) | Reinforcement Learning | A reinforcement-learning experiment |
+| [**PromptShell**](https://github.com/Mahir-bot-2003/PromptShell) | Developer Tools | A project exploring prompt-focused tooling |
 
-<sub>LLMs from scratch · Multi-Agent Systems · PPO Reinforcement Learning</sub>
+> Browse my [repositories](https://github.com/Mahir-bot-2003?tab=repositories) for more experiments and source code.
 
-</td>
-<td valign="top" width="50%">
-
-### 👁️ Computer Vision & UI
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-
-<sub>Real-time gesture tracking · Desktop &amp; web interfaces</sub>
-
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%">
-
-### 🛠️ Tools & Workflow
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-</td>
-<td valign="top" width="50%">
-
-### 📚 Exploring
-- Transformer internals &amp; tokenization
-- Reward shaping &amp; policy gradients
-- Stateful multi-agent orchestration
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>🧪 Featured Projects</b> — <sub>click to expand</sub></summary>
-
-<br/>
-
-| Project | What it is | Stack |
-| :--- | :--- | :--- |
-| [**AI_debate_arena**](https://github.com/Mahir-bot-2003/AI_debate_arena) | Stateful, multi-agent AI debate platform where five specialized agents argue across structured rounds, verify claims, and produce a verdict. | `Python` `Multi-Agent` |
-| [**SMALL_GPT**](https://github.com/Mahir-bot-2003/SMALL_GPT) | Minimal GPT-style language model trained from scratch on the TinyStories dataset. | `Python` `PyTorch` |
-| [**Lunar_lander**](https://github.com/Mahir-bot-2003/Lunar_lander) | Neural network trained with PPO reinforcement learning, custom reward shaping, and reward hacking demos. | `Python` `RL` `PPO` |
-| [**Cat_gesture_meme**](https://github.com/Mahir-bot-2003/Cat_gesture_meme) | Real-time hand/gesture tracker desktop app built with MediaPipe, OpenCV, and CustomTkinter. | `Python` `OpenCV` `MediaPipe` |
-
-</details>
-
----
-
-## 📊 GitHub in Numbers
+## Technology & Tools
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mahir-bot-2003&hide_border=true&ring=0EA5E9&fire=0EA5E9&currStreakLabel=0EA5E9&background=00000000&stroke=30363D&sideLabels=8B949E&dates=6E7681" alt="GitHub contribution streak" />
+<img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,fastapi, pytorch,opencv,numpy,pandas,matplotlib,git,github,vscode&perline=7" alt="Technology icons"/>
 
-<br/><br/>
+</div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mahir-bot-2003/Mahir-bot-2003/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mahir-bot-2003/Mahir-bot-2003/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Mahir-bot-2003/Mahir-bot-2003/output/github-contribution-grid-snake.svg" />
-</picture>
+**Areas of interest**
+
+- Python development and API engineering
+- Machine learning and deep learning
+- LLMs, prompt engineering, and agentic workflows
+- Data analysis and visualization
+- Computer vision
+- Algorithms and problem solving
+
+*The tools listed here reflect my learning and project interests; individual repositories document the stack used in each project.*
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Mahir-bot-2003&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahir-bot-2003&layout=compact&hide_border=true&theme=transparent" alt="Most used languages"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Mahir-bot-2003&hide_border=true&theme=transparent" alt="GitHub contribution streak"/>
+
+</div>
+
+## Let's Connect
+
+I'm always interested in learning from other builders, collaborating on meaningful projects, and exchanging ideas around software and AI.
+
+<div align="center">
+
+<a href="https://github.com/Mahir-bot-2003"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="Follow on GitHub"/></a>
+<a href="https://github.com/Mahir-bot-2003?tab=repositories"><img src="https://img.shields.io/badge/Explore-My_Projects-2F81F7?style=for-the-badge&logo=github" alt="Explore projects"/></a>
 
 </div>
 
 ---
 
-## 🚀 What I'm Up To
-
-- 🤖 &nbsp;Building **multi-agent AI platforms** and structured reasoning workflows
-- 🧠 &nbsp;Training **small language models** and **RL agents** from scratch to understand the math and failure modes
-- 👁️ &nbsp;Experimenting with **real-time computer vision** pipelines
-- 🎯 &nbsp;Looking for **AI / ML internships** and **research opportunities**
+<div align="center">
+  <sub>Build with curiosity. Learn by doing. Keep shipping.</sub>
+</div>
