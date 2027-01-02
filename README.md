@@ -49,7 +49,7 @@ A few projects that represent the areas I'm exploring:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,fastapi, pytorch,opencv,numpy,pandas,matplotlib,git,github,vscode&perline=7" alt="Technology icons"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,fastapi,pytorch,opencv,numpy,pandas,matplotlib,git,github,vscode&perline=7" alt="Technology icons"/>
 
 </div>
 
