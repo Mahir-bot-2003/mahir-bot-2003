@@ -30,18 +30,18 @@ I enjoy moving between the fundamentals—algorithms, model training, data analy
 
 ## Projects
 
-A selection of projects I'm building and exploring.
+A selection of projects where I explore AI, machine learning, and practical software engineering.
 
-| Project | Focus |
+| Project | Overview |
 |:--|:--|
-| [AI Debate Arena](https://github.com/Mahir-bot-2003/AI_debate_arena) | Multi-agent AI |
-| [SARA-AI](https://github.com/Mahir-bot-2003/SARA-AI) | AI application |
-| [Small GPT](https://github.com/Mahir-bot-2003/SMALL_GPT) | Language models |
-| [Lunar Lander](https://github.com/Mahir-bot-2003/Lunar_lander) | Reinforcement learning |
-| [Medicqo](https://github.com/Mahir-bot-2003/Medicqo) | Healthcare application |
-| [Afterglow](https://github.com/Mahir-bot-2003/Afterglow) | Software project |
-| [Mule Detection Model](https://github.com/Mahir-bot-2003/Mule-Detection-model) | Machine learning |
-| [EdgeSafety AI](https://github.com/Mahir-bot-2003/EdgeSafety-AI) | AI / safety systems |
+| [**AI Debate Arena**](https://github.com/Mahir-bot-2003/AI_debate_arena) | A multi-agent debate platform built with LangGraph and Gemini. Specialized agents research, challenge arguments, and evaluate a topic through structured debate rounds with human input. |
+| [**SARA-AI**](https://github.com/Mahir-bot-2003/SARA-AI) | A voice-based AI reservation assistant for the hospitality industry. It supports natural conversations for hotel and restaurant bookings, guest requests, and reservation confirmations. |
+| [**Small GPT**](https://github.com/Mahir-bot-2003/SMALL_GPT) | A from-scratch GPT-style learning project using the TinyStories dataset. It explores dataset preparation, GPT-2 tokenization, and the foundations of training a small Transformer language model. |
+| [**Lunar Lander**](https://github.com/Mahir-bot-2003/Lunar_lander) | A reinforcement-learning experiment that trains a neural network to land a lunar module using Proximal Policy Optimization (PPO) and custom reward shaping. |
+| [**Medicqo**](https://github.com/Mahir-bot-2003/Medicqo) | A hospital CRM and digital-prescription application. It helps doctors manage patients, generate PDF prescriptions, and send them through WhatsApp or Telegram. |
+| [**Afterglow**](https://github.com/Mahir-bot-2003/Afterglow) | A Windows desktop music-visual experience that uses Spotify playback information to create cinematic visuals, synchronized display experiences, and kinetic typography. |
+| [**Mule Detection Model**](https://github.com/Mahir-bot-2003/Mule-Detection-model) | A financial-crime detection project focused on identifying potential mule accounts from customer, account, and transaction data through feature engineering and machine-learning predictions. |
+| [**EdgeSafety AI**](https://github.com/Mahir-bot-2003/EdgeSafety-AI) | A real-time PPE and workplace-safety monitoring system using YOLOv8. It detects safety equipment and incidents across camera feeds, with a FastAPI dashboard and alert integrations. |
 
 ## Technology & Tools
 
