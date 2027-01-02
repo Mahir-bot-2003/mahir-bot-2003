@@ -28,77 +28,26 @@ I enjoy moving between the fundamentals—algorithms, model training, data analy
 - ⚙️ **Building products:** taking ideas from prototype to usable experiences
 - 🌱 **Current mindset:** learn deeply, ship consistently, and improve through feedback
 
-## Project Portfolio
+## Projects
 
-A focused collection of projects across AI, machine learning, and intelligent applications.
+A selection of projects I'm building and exploring.
 
-<div align="center">
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 [AI Debate Arena](https://github.com/Mahir-bot-2003/AI_debate_arena)
-Multi-agent AI debate project.
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 [SARA-AI](https://github.com/Mahir-bot-2003/SARA-AI)
-AI-powered application project.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔬 [Small GPT](https://github.com/Mahir-bot-2003/SMALL_GPT)
-A small GPT-style language-model experiment.
-
-</td>
-<td width="50%" valign="top">
-
-### 🚀 [Lunar Lander](https://github.com/Mahir-bot-2003/Lunar_lander)
-Reinforcement-learning experiment.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏥 [Medicqo](https://github.com/Mahir-bot-2003/Medicqo)
-Healthcare-focused application project.
-
-</td>
-<td width="50%" valign="top">
-
-### ✨ [Afterglow](https://github.com/Mahir-bot-2003/Afterglow)
-Explore the project and its implementation.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ [Mule Detection Model](https://github.com/Mahir-bot-2003/Mule-Detection-model)
-Machine-learning project focused on mule detection.
-
-</td>
-<td width="50%" valign="top">
-
-</td>
-</tr>
-</table>
-
-</div>
-
-> Explore the source code and project details in each repository.
+| Project | Focus |
+|:--|:--|
+| [AI Debate Arena](https://github.com/Mahir-bot-2003/AI_debate_arena) | Multi-agent AI |
+| [SARA-AI](https://github.com/Mahir-bot-2003/SARA-AI) | AI application |
+| [Small GPT](https://github.com/Mahir-bot-2003/SMALL_GPT) | Language models |
+| [Lunar Lander](https://github.com/Mahir-bot-2003/Lunar_lander) | Reinforcement learning |
+| [Medicqo](https://github.com/Mahir-bot-2003/Medicqo) | Healthcare application |
+| [Afterglow](https://github.com/Mahir-bot-2003/Afterglow) | Software project |
+| [Mule Detection Model](https://github.com/Mahir-bot-2003/Mule-Detection-model) | Machine learning |
+| [EdgeSafety AI](https://github.com/Mahir-bot-2003/EdgeSafety-AI) | AI / safety systems |
 
 ## Technology & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,fastapi,pytorch,opencv,numpy,pandas,matplotlib,git,github,vscode&perline=7" alt="Technology icons"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,fastapi,pytorch,opencv,git,github,vscode&perline=6" alt="Technology icons"/>
 
 </div>
 
